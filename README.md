@@ -81,8 +81,8 @@ More on my [repositories page](https://github.com/leonard0meireles?tab=repositor
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=leonard0meireles&show_icons=true&theme=dark&hide_border=true&bg_color=00000000">
-  <img alt="Leonardo's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=leonard0meireles&show_icons=true&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=leonard0meireles&show_icons=true&hide_border=true&bg_color=00000000">
+  <img alt="Leonardo's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=leonard0meireles&show_icons=true&hide_border=true">
 </picture>
 </p>
 
