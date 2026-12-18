@@ -78,11 +78,10 @@ Veja mais na minha [página de repositórios](https://github.com/leonard0meirele
 <h1 align="left">Estatísticas do GitHub:</h1>
 
 ###
-
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=leonard0meireles&show_icons=true&theme=dark&hide_border=true&bg_color=00000000">
-  <img alt="Estatísticas do GitHub do Leonardo" src="https://github-readme-stats.vercel.app/api?username=leonard0meireles&show_icons=true&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=leonard0meireles&show_icons=true&hide_border=true&bg_color=00000000">
+  <img alt="Estatísticas do GitHub do Leonardo" src="https://github-stats-extended.vercel.app/api?username=leonard0meireles&show_icons=true&hide_border=true">
 </picture>
 </p>
 
